@@ -1,0 +1,6 @@
+project_id            = "ai-applications-470811"
+region                = "us-east1"
+zone                  = "us-east1-b"
+cluster_name          = "lyric-k8s-us-east"
+artifact_repo_name    = "lyricartifact"
+artifact_repo_location= "us-central1"
